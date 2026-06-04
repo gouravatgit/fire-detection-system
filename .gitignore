@@ -1,0 +1,39 @@
+# ─── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ─── Virtual Environments ────────────────────────────────
+venv/
+venv310/
+fire_venv/
+env/
+.env/
+
+# ─── Large model files (>100MB — GitHub limit) ───────────
+# EfficientNetB4 fine-tuned model (132 MB)
+fire_efficientnet.keras
+
+# Lightweight trained model (can include if needed)
+# fire_detection_model_v2.keras
+
+# YOLOv8 pretrained weights
+yolov8n.pt
+
+# ─── Training Dataset (large) ────────────────────────────
+fire dataset/
+
+# ─── Local captures / screenshots ────────────────────────
+captures/
+
+# ─── OS / Editor junk ────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ─── Misc ────────────────────────────────────────────────
+*.log
+*.tmp
